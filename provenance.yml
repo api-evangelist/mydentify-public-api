@@ -101,10 +101,13 @@ artifacts:
   heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-20.yml:
+    method: unknown
+    evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -171,6 +174,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/mydentify-public-api-lifecycle.yml:
@@ -245,9 +251,6 @@ artifacts:
   skills/mydentify-public-api-submit-to-mydentify.md:
     method: unknown
     evidence: no authorship recorded
-  sla/mydentify-public-api-sla.yml:
-    method: generated
-    evidence: declared in the artifact
   terms/mydentify-public-api-terms-of-service.yml:
     method: harvested
     evidence: declared in the artifact

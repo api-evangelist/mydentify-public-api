@@ -1,3 +1,4 @@
+aid: mydentify-public-api
 name: Mydentify Public API
 description: >-
   Public, keyless REST API for Mydentify — a permanent product directory with weekly
@@ -38,7 +39,7 @@ accessModel:
   - authentication
   - security
   - sandbox
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://mydentify.com/favicon.svg
 url: https://raw.githubusercontent.com/api-evangelist/mydentify-public-api/refs/heads/main/apis.yml
