@@ -39,7 +39,7 @@ accessModel:
   - authentication
   - security
   - sandbox
-  generated: '2026-11-20'
+  generated: '2026-12-04'
   method: derived
 image: https://mydentify.com/favicon.svg
 url: https://raw.githubusercontent.com/api-evangelist/mydentify-public-api/refs/heads/main/apis.yml
@@ -48,13 +48,13 @@ modified: '2026-08-09'
 specificationVersion: '0.23'
 tags:
   - Product Discovery
-  - startup directories
+  - Startup Directories
   - Leaderboards
   - Research
   - Software-as-a-Service
   - Developer Tools
   - Agent-Native
-  - Llms.txt
+  - llms.txt
   - Agent Skills
   - Directories
 tags_raw:
@@ -367,6 +367,9 @@ common:
   url: eligibility/mydentify-public-api-eligibility.yml
 - type: AIPreferences
   url: ai-preferences/mydentify-public-api-ai-preferences.yml
+- type: AgentSkills
+  url: https://mydentify.com/.well-known/agent-skills/index.json
+  name: Agent Skills Index
 x-enrichment:
   date: '2026-08-09'
   status: enriched
